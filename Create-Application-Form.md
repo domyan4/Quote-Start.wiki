@@ -1,0 +1,1 @@
+To create a new application form a service request is made to **Partner Engine** with the following payload. It will return a `redirect_url` that the consumer can then use to load and start the application form process.
