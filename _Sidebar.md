@@ -1,5 +1,5 @@
-![Bold Penguin logo](https://github.com/domyan4/Quote-Start/blob/master/Wordmark%20Small.png)* 
-[Quote Start Mechanism](https://github.com/domyan4/Quote-Start/wiki/Quote-Start-Mechanism)
+![Bold Penguin logo](https://github.com/domyan4/Quote-Start/blob/master/Wordmark%20Small.png)
+* [Quote Start Mechanism](https://github.com/domyan4/Quote-Start/wiki/Quote-Start-Mechanism)
   * [API](https://github.com/domyan4/Quote-Start/wiki/API)
   * [Authenticate](https://github.com/domyan4/Quote-Start/wiki/Authenticate)
     * [Request](https://github.com/domyan4/Quote-Start/wiki/Request-Path)
