@@ -1,0 +1,1 @@
+What does the client/partner need to do before starting the QSM API build or integration
